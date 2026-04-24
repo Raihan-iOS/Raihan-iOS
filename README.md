@@ -32,7 +32,6 @@ I am a **Senior iOS Engineer** with **6 years of experience** specializing in hi
 - **ZiCharge:** Digital wallet and rewards platform built with Swift/Combine.
 - **Dhaka WASA:** Utility payment platform serving 100k+ users.
 
----
 
 ---
 
@@ -44,6 +43,23 @@ While my public GitHub activity may appear low, my professional work involves:
 - Maintaining high-security standards (PCI-DSS compliance, SSL Pinning).
 - Managing private CI/CD pipelines and App Store deployments.
 
+---
+## 📱 Production Impact (Live on App Store)
+
+| App | Role | Impact | Link |
+| :--- | :--- | :--- | :--- |
+| **FastPay Wallet** | **Senior iOS Dev** | Iraq's #1 Fintech Super-App; millions of users | [View on App Store](https://apps.apple.com/us/app/fastpay-wallet/id1255784969) |
+| **FastPay Merchant** | **Senior iOS Dev** | QR payment & settlement platform for Iraqi businesses | [View on App Store](https://apps.apple.com/us/app/fastpay-merchant/id1453298811) |
+| **FastPay Agent** | **Senior iOS Dev** | Nationwide cash-in/out network and onboarding | [View on App Store](https://apps.apple.com/us/app/fastpay-agent/id1554268528) |
+| **ZiCharge** | **Senior iOS Dev** | Leading Digital Wallet & Gaming Rewards platform | [View on App Store](https://apps.apple.com/iq/app/zicharge/id1611304451) |
+| **Dhaka WASA** | **iOS Dev** | 100k+ users; first water utility payment app in BD | [View on App Store](https://apps.apple.com/us/app/dhaka-wasa/id1546970166) |
+| **Easy.com.bd** | **iOS Dev** | Major utility & recharge app for all local operators | [View on App Store](https://apps.apple.com/us/app/easy-com-bd-bill-topup-fee/id1052756245) |
+| **Dalkurd FF** | **Senior iOS Dev** | Official app for Swedish football club; live match tech | [View on App Store](https://apps.apple.com/ch/app/dalkurd-ff/id1638100075) |
+
+---
+
+> ### 💡 Note on Professional Activity
+> Most of my daily contributions occur within private enterprise repositories for organizations like **Newroz Technologies** and **SSL Wireless**. The production apps listed above represent the culmination of that work, involving modular MVVM-C architectures, high-security SSL Pinning, and scaling for millions of active sessions.
 ---
 
 ## 📈 GitHub Statistics
